@@ -1,0 +1,21 @@
+{
+    "author": "simonilic@hotmail.com",
+    "dependencies": {},
+    "keywords": [],
+    "name": "iphone-shortcuts",
+    "pebble": {
+        "displayName": "iPhone Shortcuts",
+        "enableMultiJS": true,
+        "messageKeys": [],
+        "projectType": "native",
+        "resources": {
+            "media": []
+        },
+        "sdkVersion": "3",
+        "uuid": "41963091-94dc-4e61-853c-4ddfed8c652d",
+        "watchapp": {
+            "watchface": false
+        }
+    },
+    "version": "1.0.0"
+}
