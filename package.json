@@ -1,17 +1,29 @@
 {
     "author": "simonilic@hotmail.com",
-    "dependencies": {},
+    "dependencies": {
+        "@rebble/clay": "1.0.8"
+    },
     "keywords": [],
     "name": "iphone-shortcuts",
     "pebble": {
+        "capabilities": [
+            "configurable"
+        ],
         "displayName": "iPhone Shortcuts",
         "enableMultiJS": true,
-        "messageKeys": [],
+        "messageKeys": [
+            "SEND_EMAIL"
+        ],
         "projectType": "native",
         "resources": {
             "media": []
         },
         "sdkVersion": "3",
+        "targetPlatforms": [
+            "aplite",
+            "basalt",
+            "chalk"
+        ],
         "uuid": "41963091-94dc-4e61-853c-4ddfed8c652d",
         "watchapp": {
             "watchface": false
