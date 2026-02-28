@@ -53,6 +53,32 @@ module.exports = [
     ]
   },
   {
+    "type": "section",
+    "items": [
+      {
+        "type": "heading",
+        "defaultValue": "3. Menu Configuration"
+      },
+      {
+        "type": "text",
+        "defaultValue": "Define your shortcut menu as JSON. Each item is a shortcut or folder:"
+      },
+      {
+        "type": "text",
+        "defaultValue": "<div style='font-size:12px; background:#f5f5f5; padding:8px; border-radius:4px; font-family:monospace;'>[{\"type\":\"shortcut\",\"name\":\"open door\"},{\"type\":\"folder\",\"name\":\"msgs\",\"items\":[{\"type\":\"shortcut\",\"name\":\"read\"},{\"type\":\"shortcut\",\"name\":\"send\"}]}]</div>"
+      },
+      {
+        "type": "input",
+        "messageKey": "menu_json",
+        "defaultValue": "",
+        "label": "Menu JSON:",
+        "attributes": {
+          "placeholder": "[{\"type\":\"shortcut\",\"name\":\"my shortcut\"}]"
+        }
+      }
+    ]
+  },
+  {
     "type": "submit",
     "defaultValue": "Save Settings"
   }

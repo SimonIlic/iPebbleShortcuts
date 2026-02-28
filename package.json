@@ -12,7 +12,14 @@
         "displayName": "iPhone Shortcuts",
         "enableMultiJS": true,
         "messageKeys": [
-            "SEND_EMAIL"
+            "TransferType",
+            "TransferLength",
+            "TransferChunk",
+            "TransferChunkLength",
+            "TransferIndex",
+            "TransferComplete",
+            "Session",
+            "ShortcutName"
         ],
         "projectType": "native",
         "resources": {
